@@ -745,6 +745,19 @@
  ],
  "news": [
   {
+   "date": "2026-11-30",
+   "level": "info",
+   "product": "*",
+   "title": {
+    "ja": "ESP32-S3 用の NS-4000(ドイツ式)と星図を公開しました(テスト配信)",
+    "en": "NS-4000 (German equatorial) and the star chart for ESP32-S3 are out (test distribution)"
+   },
+   "body": {
+    "ja": "ESP32-S3 の基板(N8R8・N16R8)で、NS-4000 のドイツ式 v1.2.26 と星図を使えるようになりました。ESP32-S3 に入れた LUNA Base の Store から、NS-4000 と、「星図」「星図のデータ」の 2 つを入れてください。LUNA Base は https://onstepninja.github.io/LUNA-Extras/install/ から USB で入れられます。ピンは ESP32 版と違い、今後変わることがあるので、配線の前に Store のファームの説明を読んでください。モーターをつないだ試験はまだです。フォーク式と経緯台式は準備中です。ESP32 用と ESP32-S3 用のファームは別のもので、S3 用のファームは ESP32 の基板の Store には出ません。",
+    "en": "NS-4000 v1.2.26 (German equatorial) and the star chart now run on ESP32-S3 boards (N8R8 and N16R8). In LUNA Store on an ESP32-S3 board with LUNA Base, install NS-4000 and both \"Star chart\" and \"Star chart data\". You can install LUNA Base over USB from https://onstepninja.github.io/LUNA-Firmware/install/ The pins differ from the ESP32 version and may still change, so read the firmware description in the Store before wiring. It has not been tested with motors yet. The fork and alt-azimuth versions are in preparation. ESP32 and ESP32-S3 use different firmware, and the S3 firmware is not listed in LUNA Store on ESP32 boards."
+   }
+  },
+  {
    "date": "2026-11-27",
    "level": "info",
    "product": "*",
