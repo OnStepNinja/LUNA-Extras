@@ -1,7 +1,47 @@
 {
  "format": 1,
  "updated": "2026-11-10",
- "firmware": [],
+ "firmware": [
+  {
+   "product": "NS-4000",
+   "mark": "LUNA OnStepNinja NS-4000 v",
+   "name": "OnStepNinja NS-4000",
+   "version": "1.2.26",
+   "lang": "ja",
+   "layout": "esp32s3-8mb-1",
+   "chip": "esp32s3",
+   "status": "test",
+   "url": "https://raw.githubusercontent.com/OnStepNinja/LUNA-Extras/main/bin/NS4000_s3_v1.2.26_ja.bin",
+   "size": 1284800,
+   "sha256": "d19be69201c130e090f50461d6e82e33ad33012b4a7c14ea3ed78ec88d088fee",
+   "title": {
+    "ja": "テスト配信です。ESP32-S3 用の OnStep + AiBridge 赤道儀ファーム(ドイツ式)",
+    "en": "Test distribution. OnStep + AiBridge mount firmware for ESP32-S3 (German equatorial)"
+   },
+   "changes": {
+    "ja": "テスト配信です。ESP32-S3(N8R8・N16R8)用のドイツ式赤道儀のファームです。機能は ESP32 版の 1.2.24 を元にしています。ピンは ESP32 版と違います: 赤経 STEP 21・DIR 8・電流ダウン 7、赤緯 STEP 47・DIR 10・電流ダウン 6、状態の LED 2(H で点灯。GPIO → 抵抗 → LED → GND)、ブザー 4、シャッター 9、SEL 18、ST4 RA- 39・DE- 40・DE+ 41・RA+ 42。信号は 3.3V です。GPIO5・11〜14 は何もつながず、SD カードとカメラも使わないでください。SEL を押したまま電源を入れないでください。モーターをつないだ試験はまだです。ピンは変わることがあるので、基板の製造にはまだ使わないでください"
+   },
+   "license": "GPL v3 (source: https://github.com/OnStepNinja/OnStepNinja-NS4000)",
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/OnStepNinja/LUNA-Extras/main/images/ja/starchart_ns4000.jpg",
+     "caption": {
+      "ja": "星図アプリの画面の例(NS-4000 につないだところ)"
+     }
+    }
+   ],
+   "hw": "ns4000",
+   "color": "blue",
+   "variant": {
+    "ja": "ドイツ式(赤道儀)",
+    "en": "German equatorial"
+   },
+   "category": {
+    "ja": "NS-4000/5000",
+    "en": "NS-4000/5000"
+   }
+  }
+ ],
  "hardware": {
   "ns4000": {
    "name": {
@@ -62,7 +102,46 @@
    }
   }
  },
- "apps": [],
+ "apps": [
+  {
+   "product": "NS-4000 / NS-5000X",
+   "name": "starchart_ja.html",
+   "version": "0.9.3",
+   "lang": "ja",
+   "url": "https://raw.githubusercontent.com/OnStepNinja/LUNA-Extras/main/apps/ja/0.9.3/starchart_ja.html",
+   "size": 107056,
+   "sha256": "79d3728c88f946dd47c9f5efc9a72301a62903c8c1e7b8c0c9b4e202de1732ba",
+   "title": {
+    "ja": "星図"
+   },
+   "category": {
+    "ja": "星図"
+   },
+   "license": "Freeware (LICENSE)",
+   "changes": {
+    "ja": "テスト配信です。開発版です。2 つ要ります: この星図と「星図のデータ」。両方を入れてください。NS-5000X(v0.8.4 以降)でも、マウント操作の画面に 速度・追尾・パーク/ホーム・制限・機構 のタブが出るようにしました。GOTO 速度はスピードテーブルの番号で選び、「保存」で次回も同じ状態になります。機構では steps/度(基本定数 ÷ 360)をすぐに反映できます"
+   }
+  },
+  {
+   "product": "NS-4000 / NS-5000X",
+   "name": "starchart_ja_data.js",
+   "version": "0.9.0",
+   "lang": "ja",
+   "url": "https://raw.githubusercontent.com/OnStepNinja/LUNA-Extras/main/apps/ja/starchart_ja_data.js",
+   "size": 91449,
+   "sha256": "8bcc14d87c878757efb68760de98928cdc57700228c715181e4112a47061f4fe",
+   "title": {
+    "ja": "星図のデータ"
+   },
+   "category": {
+    "ja": "星図"
+   },
+   "license": "Freeware (LICENSE)",
+   "changes": {
+    "ja": "テスト配信です。星図のデータ。「星図」と一緒に入れてください"
+   }
+  }
+ ],
  "data": [],
  "news": [
   {
@@ -79,16 +158,16 @@
    }
   },
   {
-   "date": "2026-11-27",
+   "date": "2026-11-29",
    "level": "info",
    "product": "*",
    "title": {
-    "ja": "ESP32-S3 用のファームは準備中です",
-    "en": "Firmware for ESP32-S3 is in preparation"
+    "ja": "ESP32-S3 用の NS-4000(ドイツ式)と星図を出しました(テスト配信)",
+    "en": "NS-4000 (German equatorial) and the star chart for ESP32-S3 (test distribution)"
    },
    "body": {
-    "ja": "この基板(ESP32-S3)用のファームとアプリは、まだ LUNA Store にありません。用意ができたら、ここでお知らせします。ESP32(NS-4000 の基板など)用のファームは、この基板には入りません。",
-    "en": "There is no firmware or app for this board (ESP32-S3) in LUNA Store yet. We will announce it here when it is ready. Firmware for ESP32 (such as the NS-4000 board) cannot be installed on this board."
+    "ja": "ESP32-S3 の基板で、NS-4000 のドイツ式 v1.2.26 と星図を使えるようになりました。星図は「星図」と「星図のデータ」の 2 つを入れてください。ピンは ESP32 版と違うので、配線の前にファームの説明を読んでください。モーターをつないだ試験はまだです。フォーク式と経緯台式は準備中です。ESP32 用のファームは、この基板には入りません。",
+    "en": "NS-4000 v1.2.26 (German equatorial) and the star chart are now available for ESP32-S3 boards. The star chart needs 2 files: \"Star chart\" and \"Star chart data\". The pins differ from the ESP32 version, so read the firmware description before wiring. It has not been tested with motors yet. The fork and alt-azimuth versions are in preparation. Firmware for ESP32 cannot be installed on this board."
    }
   },
   {
