@@ -5,6 +5,7 @@
   "esp32-4mb-1": "https://raw.githubusercontent.com/OnStepNinja/LUNA-Extras/main/catalog/esp32-4mb-1.json",
   "esp32s3-8mb-1": "https://raw.githubusercontent.com/OnStepNinja/LUNA-Extras/main/catalog/esp32s3-8mb-1.json",
   "full:esp32-4mb-1": "https://raw.githubusercontent.com/OnStepNinja/LUNA-Extras/main/catalog/full/esp32-4mb-1.json",
-  "full:esp32s3-8mb-1": "https://raw.githubusercontent.com/OnStepNinja/LUNA-Extras/main/catalog/full/esp32s3-8mb-1.json"
+  "full:esp32s3-8mb-1": "https://raw.githubusercontent.com/OnStepNinja/LUNA-Extras/main/catalog/full/esp32s3-8mb-1.json",
+  "rpi-arm64-1": "https://raw.githubusercontent.com/OnStepNinja/LUNA-Extras/main/catalog/rpi-arm64-1.json"
  }
 }
