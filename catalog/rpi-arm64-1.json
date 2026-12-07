@@ -19,6 +19,51 @@
     "en": "The first version of LUNA Base for Raspberry Pi in the LUNA Store. When the Pi is on your home Wi-Fi, the Base can be updated from the LUNA Store. If the new Base does not work, the Pi goes back by itself."
    },
    "license": "Freeware"
+  },
+  {
+   "product": "LUNA-PI-BASE",
+   "name": "LUNA Base for Raspberry Pi",
+   "version": "0.6.2",
+   "layout": "rpi-arm64-1",
+   "url": "https://raw.githubusercontent.com/OnStepNinja/LUNA-Extras/main/pi/luna-pi-base-0.6.2.zip",
+   "size": 49240,
+   "sha256": "ef07a9b45de82b9363cb15401bd14b3345392cccd884c3c6fdec548a9fa690a9",
+   "title": {
+    "ja": "LUNA Base(Raspberry Pi 版)",
+    "en": "LUNA Base for Raspberry Pi"
+   },
+   "changes": {
+    "ja": "v0.6.2: タブを「ネットワーク・アプリ・お知らせ・入れたもの・Store・設定・状態と記録・電源」にしました。Store から Pi のファーム(LUNA Pi カメラなど)を入れ、起動・停止・削除できます。Alpaca の機器はファームへ中継し、家の中の画面(LUNA Imaging など)から使えるように CORS を付けました。見つかったカメラを表示します。カメラを使うには、カメラの使える SD イメージ(0.6.0 以降)が要ります。動かなければ、自動で前の Base に戻ります。",
+    "en": "v0.6.2: new tabs Network, Apps, News, Installed, Store, Settings, Status and log, Power. Install firmware for the Pi from the LUNA Store (such as LUNA Pi Camera), and start, stop or remove it. Alpaca devices are passed to the firmware, with CORS for pages on your home network (such as LUNA Imaging). Shows the camera that was found. A camera needs an SD image that can use it (0.6.0 or later). If the new Base does not work, the Pi goes back by itself."
+   },
+   "license": "Freeware"
+  }
+ ],
+ "packages": [
+  {
+   "kind": "firmware",
+   "name": "luna-pi-camera",
+   "version": "0.1.5",
+   "url": "https://raw.githubusercontent.com/OnStepNinja/LUNA-Extras/main/pi/firmware-luna-pi-camera-0.1.5.zip",
+   "size": 13100,
+   "sha256": "5ea038c32e913ad988ba61c5bc21cf11fa294a623337c1754055d41809981ea6",
+   "title": {
+    "ja": "LUNA Pi カメラ(Alpaca)",
+    "en": "LUNA Pi Camera (Alpaca)"
+   },
+   "license": "Freeware",
+   "summary": {
+    "ja": "Raspberry Pi Zero 2 W とカメラモジュールを ASCOM Alpaca のカメラにします。NINA・LUNA Imaging から撮影できます。IMX219(Camera Module 2・PiNoir)で試しています。生データ(10 ビット)をそのまま渡し、ビン 1・2、切り出し(サブフレーム)、ゲインが使えます。カメラは起動のたびに自動で見つけます。機器の設定ページ(試し撮り・露出の上限・画素の大きさ)があります。カメラの使える SD イメージ(0.6.0 以降)と LUNA Base 0.6.0 以降が要ります。",
+    "en": "Turns a Raspberry Pi Zero 2 W and a camera module into an ASCOM Alpaca camera. Capture from NINA or LUNA Imaging. Tested with the IMX219 (Camera Module 2, PiNoir). Gives the raw data (10 bits) as it is, with binning 1 and 2, subframes and gain. The camera is found by itself at each start. A setup page for the device (test shot, exposure limit, pixel size). Needs an SD image that can use the camera (0.6.0 or later) and LUNA Base 0.6.0 or later."
+   },
+   "changes": {
+    "ja": "v0.1.5: 画素の大きさ(PixelSizeX/Y)にビンを掛けていたのを直しました(ASCOM ではビンなしの値。NINA のプレートソルブが正しくなります)。",
+    "en": "v0.1.5: the pixel size (PixelSizeX/Y) was multiplied by the binning. It is now the unbinned size, as ASCOM asks (plate solving in NINA gets the right scale)."
+   },
+   "category": {
+    "ja": "カメラ",
+    "en": "Camera"
+   }
   }
  ]
 }
