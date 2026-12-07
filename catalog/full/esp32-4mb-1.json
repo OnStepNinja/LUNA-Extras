@@ -659,6 +659,25 @@
    "changes": {
     "ja": "開発版(試作)です。基板の画面から ASCOM Alpaca のカメラで撮影し、画像をブラウザに残します(サムネイル・星の数と HFR・FITS / PNG で保存)。今回は撮影の機能だけで、オートフォーカス・基板の上でのオートガイドは、このあと順に出します。まだ全部の機能を実機で試せていません。試してみたい方はいませんか? ダウンロードしたら http://基板の IP/luna_imaging.html を開き「Alpaca デバイス検索」を押してください。Alpaca サーバーで、基板のアドレスを CORS で許可しておく必要があります。ご意見は Q&A へどうぞ"
    }
+  },
+  {
+   "product": "NS-4000 / NS-5000X",
+   "name": "luna_imaging.html",
+   "version": "0.22",
+   "lang": "ja",
+   "url": "https://raw.githubusercontent.com/OnStepNinja/LUNA-Extras/main/apps/ja/0.22/luna_imaging.html",
+   "size": 165770,
+   "sha256": "7d8c3a672f0a64195fcff5f4331b24fbaac7ef9d63fb1c09c0435617a8f3eecf",
+   "title": {
+    "ja": "LUNA Imaging(開発版): Alpaca のカメラで撮影"
+   },
+   "category": {
+    "ja": "ツール"
+   },
+   "license": "Freeware (LICENSE)",
+   "changes": {
+    "ja": "v0.22: 撮影に「ゲイン」の欄を足しました(空欄ならカメラのまま。接続するとカメラの範囲を表示)。LUNA Camera S3 では 0 = 自動、1〜30 = 露出とゲインを固定します。開発版(試作)です。基板の画面から ASCOM Alpaca のカメラで撮影し、画像をブラウザに残します(サムネイル・星の数と HFR・FITS / PNG で保存)。今回は撮影の機能だけで、オートフォーカス・基板の上でのオートガイドは、このあと順に出します。まだ全部の機能を実機で試せていません。ダウンロードしたら http://基板の IP/luna_imaging.html を開き「Alpaca デバイス検索」を押してください。Alpaca サーバーで、基板のアドレスを CORS で許可しておく必要があります。ご意見は Q&A へどうぞ"
+   }
   }
  ],
  "data": [
