@@ -700,6 +700,26 @@
    "changes": {
     "ja": "v0.24: カラーの表示に「白黒で表示」と「カメラの設定ページを開く」ボタンを足しました。撮影のたびにカメラのカラーの種類を読み直すので、設定ページで変えてもつなぎ直さなくて済みます。撮影の欄に説明(i)と「撮影の使い方」。v0.23: カラーの表示(RGGB はブラウザで色を作り、RGB 3 枚も受け取ります)。色合いは「背景を灰色にそろえる」と「カメラの色のまま」。FITS・PNG・サムネイルもカラー、星の数・HFR は白黒の値で測ります。開発版(試作)で、撮影の機能だけです。ダウンロードしたら http://基板の IP/luna_imaging.html を開き「Alpaca デバイス検索」を押してください。Alpaca サーバーで、基板のアドレスを CORS で許可しておく必要があります。ご意見は Q&A へどうぞ"
    }
+  },
+  {
+   "product": "NS-4000 / NS-5000X",
+   "name": "luna_imaging.html",
+   "version": "0.28",
+   "date": "2026-12-10",
+   "lang": "ja",
+   "url": "https://raw.githubusercontent.com/OnStepNinja/LUNA-Extras/main/apps/ja/0.28/luna_imaging.html",
+   "size": 185216,
+   "sha256": "426a276c0ec24f098960a3643c83e85a93cfb223dc9e82143f12bce30eda3090",
+   "title": {
+    "ja": "LUNA Imaging(開発版): Alpaca のカメラで撮影"
+   },
+   "category": {
+    "ja": "ツール"
+   },
+   "license": "Freeware (LICENSE)",
+   "changes": {
+    "ja": "v0.28: 「表示でもホットピクセルを消す(保存はそのまま)」のチェックを足しました。画面の赤・青の小さな点を消して見られます。保存する画像・FITS は変わりません。v0.27: 星の数・HFR を測るときだけホットピクセルを除きます(Raspberry Pi のカメラで、−5℃ の実際の空で確かめました)。撮影の結果に除いた数(ホット)、FITS に HOTPIX。v0.25: 画面の上に LUNA Project へのリンクと、ライセンス・支援の窓(♥)。開発版(試作)で、撮影の機能だけです。ダウンロードしたら http://基板の IP/luna_imaging.html を開き「Alpaca デバイス検索」を押してください。Alpaca サーバーで、基板のアドレスを CORS で許可しておく必要があります。ご意見は Q&A へどうぞ"
+   }
   }
  ],
  "data": [
