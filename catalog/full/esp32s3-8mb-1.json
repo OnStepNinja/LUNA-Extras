@@ -63,6 +63,7 @@
    "mark": "LUNA OnStepNinja NS-4000 v",
    "name": "OnStepNinja NS-4000",
    "version": "1.2.26",
+   "date": "2026-11-29",
    "lang": "ja",
    "layout": "esp32s3-8mb-1",
    "chip": "esp32s3",
@@ -187,6 +188,7 @@
    "product": "NS-4000 / NS-5000X",
    "name": "starchart_ja.html",
    "version": "0.9.3",
+   "date": "2026-11-22",
    "lang": "ja",
    "url": "https://raw.githubusercontent.com/OnStepNinja/LUNA-Extras/main/apps/ja/0.9.3/starchart_ja.html",
    "size": 107056,
@@ -206,6 +208,7 @@
    "product": "NS-4000 / NS-5000X",
    "name": "starchart_ja_data.js",
    "version": "0.9.0",
+   "date": "2026-10-29",
    "lang": "ja",
    "url": "https://raw.githubusercontent.com/OnStepNinja/LUNA-Extras/main/apps/ja/starchart_ja_data.js",
    "size": 91449,
@@ -224,6 +227,19 @@
  ],
  "data": [],
  "news": [
+  {
+   "date": "2026-12-14",
+   "level": "info",
+   "product": "*",
+   "title": {
+    "ja": "LUNA Camera S3 v0.3.0 を公開:ESP32-S3 のカメラ基板が、無料で Alpaca カメラに(テスト配信)",
+    "en": "LUNA Camera S3 v0.3.0 is out: turn an ESP32-S3 camera board into an Alpaca camera, for free (test distribution)"
+   },
+   "body": {
+    "ja": "入手しやすい Freenove の ESP32-S3 カメラ基板(ESP32-S3 WROOM CAM N16R8、カメラ GC0308)が、無料のファームで Alpaca カメラになります。NINA と LUNA Imaging で撮影できます(640×480、カラー・白黒)。手順は 3 つです。(1) 基板を USB でつなぎ、https://onstepninja.github.io/LUNA-Extras/install/ から LUNA Base を書き込みます。(2) LUNA Base で自宅の Wi-Fi を設定します。(3) LUNA Store の「ファーム」から「LUNA Camera S3 0.3.0」をダウンロードして起動します。これで、NINA の Alpaca の検索に「LUNA Camera GC0308」が出ます。小さな 8 ビットのカメラなので、昼の景色や室内、Alpaca の練習向きです。夜の星の撮影には向きません。ほかのカメラ(OV5640 など)は未対応です。ご意見は Q&A へどうぞ。",
+    "en": "The easy-to-get Freenove ESP32-S3 camera board (ESP32-S3 WROOM CAM N16R8 with the GC0308 camera) becomes an Alpaca camera with free firmware. You can take images with NINA and LUNA Imaging (640x480, color or mono). Three steps: (1) Connect the board by USB and install LUNA Base from https://onstepninja.github.io/LUNA-Firmware/install/ . (2) Set your home Wi-Fi in LUNA Base. (3) In LUNA Store, open \"Firmware\", download \"LUNA Camera S3 0.3.0\" and start it. \"LUNA Camera GC0308\" then appears in the Alpaca device search of NINA. It is a small 8-bit camera, good for daytime scenes, indoors and learning Alpaca, but not for stars at night. Other cameras (such as the OV5640) are not supported. Feedback is welcome on the Q&A board."
+   }
+  },
   {
    "date": "2026-12-09",
    "level": "info",
