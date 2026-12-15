@@ -146,6 +146,35 @@
    }
   },
   {
+   "product": "NS-5000X",
+   "mark": "NS-5000X Ver",
+   "name": "DOG NS-5000X",
+   "version": "0.8.7",
+   "date": "2026-12-15",
+   "lang": "ja",
+   "layout": "esp32-4mb-1",
+   "chip": "esp32",
+   "status": "test",
+   "url": "https://raw.githubusercontent.com/OnStepNinja/LUNA-Extras/main/bin/NS5000X_v0.8.7_ja.bin",
+   "size": 1373104,
+   "sha256": "96a8ab3c5182c05d53e4cee371e47e8bd7d99a03627edc02e0dbd405a926c1d4",
+   "title": {
+    "ja": "テスト配信です。NS-5000 互換の赤道儀ファーム",
+    "en": "Test distribution. NS-5000 compatible mount firmware"
+   },
+   "changes": {
+    "ja": "テスト配信です。ステラナビゲータ 11 と SkySafari から「STAR BOOK TEN」として Wi-Fi でつながります(同期・GOTO・停止・方向ボタン)。先に観測地を設定してください(ステラナビゲータは場所を送りません)。0.8.7: 子午線限界(:GXE9 など)を OnStep と同じ時間の分(4 分 = 1°)で読み書きするように直しました(保存されている値はそのまま)",
+    "en": "Test distribution. StellaNavigator 11 and SkySafari connect over Wi-Fi as a \"STAR BOOK TEN\" (sync, GOTO, stop, direction buttons). Set the site first (StellaNavigator does not send it). 0.8.7: the meridian limits (:GXE9 etc.) are now read and set in minutes of time (4 min = 1 deg) as in OnStep (the saved values are kept)"
+   },
+   "license": "PolyForm Noncommercial",
+   "hw": "ns4000",
+   "color": "purple",
+   "category": {
+    "ja": "NS-4000/5000",
+    "en": "NS-4000/5000"
+   }
+  },
+  {
    "product": "NS-4000",
    "mark": "LUNA OnStepNinja NS-4000 v",
    "name": "OnStepNinja NS-4000",
