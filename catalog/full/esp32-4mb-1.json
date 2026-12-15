@@ -587,6 +587,26 @@
    }
   },
   {
+   "product": "NS-4000 / NS-5000X / NS-5000Z",
+   "name": "starchart_ja.html",
+   "version": "0.9.4",
+   "date": "2026-12-15",
+   "lang": "ja",
+   "url": "https://raw.githubusercontent.com/OnStepNinja/LUNA-Extras/main/apps/ja/0.9.4/starchart_ja.html",
+   "size": 117243,
+   "sha256": "cfa88e36d9f6394c59032a4cacd0a8c9aa9989247bf206cb06a0d91ea19aa3e8",
+   "title": {
+    "ja": "星図"
+   },
+   "category": {
+    "ja": "星図"
+   },
+   "license": "Freeware (LICENSE)",
+   "changes": {
+    "ja": "テスト配信です。2 つ要ります: この星図と「星図のデータ」。両方を入れてください。0.9.4: NS-5000Z を「DOG NS-5000Z」と表示し、GOTO 速度を軸ごとに pps か恒星時の何倍かで設定できます。追尾タブに恒星時の補正(ppm)を表示、手動移動速度はハンドボックスと同じ 4 段(GOTO・20×・8×・0.5×)です。地平線の下(地面)を塗ります(レイヤー「地面」)"
+   }
+  },
+  {
    "product": "NS-4000 / NS-5000X",
    "name": "starchart_ja.html",
    "version": "0.9.1",
