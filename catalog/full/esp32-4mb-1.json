@@ -175,6 +175,29 @@
    }
   },
   {
+   "product": "NS-5000Z",
+   "mark": "DOG NS-5000Z Ver",
+   "name": "DOG NS-5000Z",
+   "version": "0.14",
+   "date": "2026-12-15",
+   "layout": "esp32-4mb-1",
+   "chip": "esp32",
+   "status": "test",
+   "license": "PolyForm Noncommercial",
+   "lang": "ja",
+   "url": "https://raw.githubusercontent.com/OnStepNinja/LUNA-Extras/main/bin/NS5000Z_v0.14_ja.bin",
+   "size": 1368000,
+   "sha256": "b104124d4a5a80fee15bc0f514a8c984cd41628c348577282f281f56fb17a3d3",
+   "title": {
+    "ja": "テスト配信です。NS-5000 の後継の赤道儀ファーム(速さを pps で設定)",
+    "en": "Test distribution. Successor of the NS-5000 mount firmware (speeds set in pps)"
+   },
+   "changes": {
+    "ja": "テスト配信です。OnStep として名乗り、On-Cue・NINA・星図などからつながります。GOTO の速さは pps(パルス/秒)で、恒星時の補正は ppm で設定します(スピードテーブルはありません)。NS-5000X の設定(1 回転のパルス・反転・加速度など)は最初の起動で引き継ぎます。子午線限界は OnStep と同じ時間の分です",
+    "en": "Test distribution. It answers as OnStep, so On-Cue, NINA and the star chart can connect. GOTO speed is set in pps and the sidereal rate correction in ppm (no speed table). NS-5000X settings (steps per revolution, direction, acceleration etc.) are taken over at the first start. Meridian limits are in minutes of time, as in OnStep"
+   }
+  },
+  {
    "product": "NS-4000",
    "mark": "LUNA OnStepNinja NS-4000 v",
    "name": "OnStepNinja NS-4000",
