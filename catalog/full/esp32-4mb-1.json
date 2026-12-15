@@ -117,6 +117,35 @@
    }
   },
   {
+   "product": "NS-5000X",
+   "mark": "NS-5000X Ver",
+   "name": "DOG NS-5000X",
+   "version": "0.8.6",
+   "date": "2026-12-15",
+   "lang": "ja",
+   "layout": "esp32-4mb-1",
+   "chip": "esp32",
+   "status": "test",
+   "url": "https://raw.githubusercontent.com/OnStepNinja/LUNA-Extras/main/bin/NS5000X_v0.8.6_ja.bin",
+   "size": 1373104,
+   "sha256": "f89dcf3f5db1e7c0f9195fe6357935dda1589f04fc775ceb41081edc22eea59c",
+   "title": {
+    "ja": "テスト配信です。NS-5000 互換の赤道儀ファーム",
+    "en": "Test distribution. NS-5000 compatible mount firmware"
+   },
+   "changes": {
+    "ja": "テスト配信です。ステラナビゲータ 11 と SkySafari から「STAR BOOK TEN」として Wi-Fi でつながります(同期・GOTO・停止・方向ボタン)。先に観測地を設定してください(ステラナビゲータは場所を送りません)",
+    "en": "Test distribution. StellaNavigator 11 and SkySafari connect over Wi-Fi as a \"STAR BOOK TEN\" (sync, GOTO, stop, direction buttons). Set the site first (StellaNavigator does not send it)"
+   },
+   "license": "PolyForm Noncommercial",
+   "hw": "ns4000",
+   "color": "purple",
+   "category": {
+    "ja": "NS-4000/5000",
+    "en": "NS-4000/5000"
+   }
+  },
+  {
    "product": "NS-4000",
    "mark": "LUNA OnStepNinja NS-4000 v",
    "name": "OnStepNinja NS-4000",
