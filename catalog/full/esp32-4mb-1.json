@@ -195,6 +195,12 @@
    "changes": {
     "ja": "テスト配信です。OnStep として名乗り、On-Cue・NINA・星図などからつながります。GOTO の速さは pps(パルス/秒)で、恒星時の補正は ppm で設定します(スピードテーブルはありません)。NS-5000X の設定(1 回転のパルス・反転・加速度など)は最初の起動で引き継ぎます。子午線限界は OnStep と同じ時間の分です",
     "en": "Test distribution. It answers as OnStep, so On-Cue, NINA and the star chart can connect. GOTO speed is set in pps and the sidereal rate correction in ppm (no speed table). NS-5000X settings (steps per revolution, direction, acceleration etc.) are taken over at the first start. Meridian limits are in minutes of time, as in OnStep"
+   },
+   "hw": "ns4000",
+   "color": "pink",
+   "category": {
+    "ja": "NS-4000/5000",
+    "en": "NS-4000/5000"
    }
   },
   {
@@ -482,8 +488,8 @@
  "hardware": {
   "ns4000": {
    "name": {
-    "ja": "NS-4000 の基板(NS-5000X・NS-4000)",
-    "en": "NS-4000 board (NS-5000X, NS-4000)"
+    "ja": "NS-4000 の基板(NS-5000X・NS-5000Z・NS-4000)",
+    "en": "NS-4000 board (NS-5000X, NS-5000Z, NS-4000)"
    },
    "note": {
     "ja": "赤道儀・架台の型に合うものを選んでください(ドイツ式・フォーク式・経緯台式)",
