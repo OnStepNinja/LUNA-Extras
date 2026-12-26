@@ -178,49 +178,6 @@
    "product": "NS-5000Z",
    "mark": "DOG NS-5000Z Ver",
    "name": "DOG NS-5000Z",
-   "version": "0.23",
-   "date": "2026-12-26",
-   "layout": "esp32-4mb-1",
-   "chip": "esp32",
-   "status": "test",
-   "license": "PolyForm Noncommercial",
-   "lang": "ja",
-   "url": "https://raw.githubusercontent.com/OnStepNinja/LUNA-Extras/main/bin/NS5000Z_v0.23_ja.bin",
-   "size": 1394128,
-   "sha256": "350a01adc7bc2593c8badc7d89605b8f1e07538c59dc3b423c40adee11258c5b",
-   "title": {
-    "ja": "テスト配信です。ドイツ式の赤道儀用のファーム。NS-4000 と同じ基板で動きます",
-    "en": "Test distribution. Firmware for German equatorial mounts. Runs on the same board as the NS-4000"
-   },
-   "changes": {
-    "ja": "有線ハンドボックスの方向ボタンと SEL、シリアル 2(GPIO16 = RX、GPIO17 = TX)、Stellarium との連携(StellaDesk)に対応しました。NS-4000 から入れ替えるときは、設定を引き継ぎません。先に NS-4000 の設定を控え、入れたあと、モーターを動かす前に 1 回転のパルス数・速さ・向きを設定してください。端子・回路図・設定のしかたは、下の説明にあります",
-    "en": "Now supports the direction buttons and SEL of the wired handbox, Serial 2 (GPIO16 = RX, GPIO17 = TX) and Stellarium (with StellaDesk). NS-4000 settings are not taken over: write them down first, and set the steps per revolution, speeds and directions before you move the motors. Pins, circuit diagram and settings are in the text below"
-   },
-   "readme": "https://raw.githubusercontent.com/OnStepNinja/LUNA-Extras/main/docs/ns5000z/ns5000z_ja.txt",
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/OnStepNinja/LUNA-Extras/main/images/ja/ns4000_esp32_circuit_v3.png",
-     "caption": {
-      "ja": "ESP32 の基本回路(NS-4000 と共通。シリアル 2 は GPIO16・17)",
-      "en": "Basic ESP32 circuit (shared with the NS-4000; Serial 2 is GPIO16 and 17)"
-     }
-    }
-   ],
-   "hw": "ns4000",
-   "color": "pink",
-   "variant": {
-    "ja": "ドイツ式(赤道儀)",
-    "en": "German equatorial"
-   },
-   "category": {
-    "ja": "NS-4000/5000",
-    "en": "NS-4000/5000"
-   }
-  },
-  {
-   "product": "NS-5000Z",
-   "mark": "DOG NS-5000Z Ver",
-   "name": "DOG NS-5000Z",
    "version": "0.14",
    "date": "2026-12-15",
    "layout": "esp32-4mb-1",
@@ -241,10 +198,6 @@
    },
    "hw": "ns4000",
    "color": "pink",
-   "variant": {
-    "ja": "ドイツ式(赤道儀)",
-    "en": "German equatorial"
-   },
    "category": {
     "ja": "NS-4000/5000",
     "en": "NS-4000/5000"
@@ -503,48 +456,6 @@
    }
   },
   {
-   "product": "LUNA-BT-SERIAL",
-   "mark": "LUNA BT Serial v",
-   "name": "LUNA BT Serial",
-   "version": "0.1.0",
-   "date": "2026-12-26",
-   "layout": "esp32-4mb-1",
-   "chip": "esp32",
-   "status": "test",
-   "lang": "ja",
-   "url": "https://raw.githubusercontent.com/OnStepNinja/LUNA-Extras/main/bin/LUNA_BT_Serial_v0.1.0.bin",
-   "size": 1077936,
-   "sha256": "e99b78138a39ef956c319e496d1ef843c628a2a97b4fe9cb07df4c7495c5259d",
-   "title": {
-    "ja": "テスト配信です。PC の Bluetooth(COM ポート)と、NS-4000 / NS-5000Z のシリアル 2 をつなぐアダプタ",
-    "en": "Test distribution. Adapter between the Bluetooth of a PC (COM port) and Serial 2 of the NS-4000 / NS-5000Z"
-   },
-   "changes": {
-    "ja": "もう 1 枚の ESP32 に入れます。赤道儀の基板には入れないでください。配線は、アダプタの GPIO17(TX)→ 基板の GPIO16(RX)、アダプタの GPIO16(RX)← 基板の GPIO17(TX)、GND どうし。信号は 3.3V、9600bps です。S3・C3 では動きません。LED(GPIO25)は、短い点滅 = 待機中、点灯 = 接続中です。LUNA Base に戻るには、BOOT ボタンを 5 秒押して離します。配線図・ペアリングのしかたは、下の説明にあります",
-    "en": "Install it on a second ESP32 board, not on the mount controller. Wiring: adapter GPIO17 (TX) to controller GPIO16 (RX), adapter GPIO16 (RX) to controller GPIO17 (TX), and GND to GND. 3.3V signals, 9600 bps. It does not run on the S3 or C3. LED (GPIO25): short blinks = waiting, on = connected. To return to LUNA Base, hold the BOOT button for 5 seconds and release it. The wiring diagram and the pairing steps are in the text below"
-   },
-   "license": {
-    "ja": "フリーウェア(下の説明を参照)。Apache 2.0 と LGPL 2.1 の部品を含みます",
-    "en": "Freeware (see the text below). Includes Apache 2.0 and LGPL 2.1 parts"
-   },
-   "readme": "https://raw.githubusercontent.com/OnStepNinja/LUNA-Extras/main/docs/btserial/luna_bt_serial_ja.txt",
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/OnStepNinja/LUNA-Extras/main/images/ja/luna_bt_serial_wiring.png",
-     "caption": {
-      "ja": "LUNA BT Serial の配線図",
-      "en": "LUNA BT Serial wiring diagram"
-     }
-    }
-   ],
-   "hw": "btserial",
-   "color": "blue",
-   "category": {
-    "ja": "Bluetooth",
-    "en": "Bluetooth"
-   }
-  },
-  {
    "product": "LUNA-Observatory",
    "mark": "AiBridgeMCP LUNA Observatory v",
    "name": "LUNA Observatory Edition (ESP32)",
@@ -632,21 +543,6 @@
     "ja": "LUNA Base",
     "en": "LUNA Base"
    }
-  },
-  "btserial": {
-   "name": {
-    "ja": "Bluetooth アダプタの基板(もう 1 枚の ESP32)",
-    "en": "Bluetooth adapter board (a second ESP32)"
-   },
-   "note": {
-    "ja": "アダプタの基板専用です。赤道儀の基板(NS-4000・NS-5000)には入れないでください",
-    "en": "For the adapter board only. Do not install it on a mount controller (NS-4000 or NS-5000)"
-   },
-   "warn": true,
-   "tab": {
-    "ja": "Bluetooth",
-    "en": "Bluetooth"
-   }
   }
  },
  "apps": [
@@ -709,27 +605,6 @@
    "changes": {
     "ja": "テスト配信です。2 つ要ります: この星図と「星図のデータ」。両方を入れてください。0.9.4: NS-5000Z を「DOG NS-5000Z」と表示し、GOTO 速度を軸ごとに pps か恒星時の何倍かで設定できます。追尾タブに恒星時の補正(ppm)を表示、手動移動速度はハンドボックスと同じ 4 段(GOTO・20×・8×・0.5×)です。地平線の下(地面)を塗ります(レイヤー「地面」)"
    }
-  },
-  {
-   "product": "NS-5000Z",
-   "name": "stelladesk.html",
-   "version": "0.2.1",
-   "date": "2026-12-26",
-   "lang": "ja",
-   "url": "https://raw.githubusercontent.com/OnStepNinja/LUNA-Extras/main/apps/ja/0.2.1/stelladesk.html",
-   "size": 34151,
-   "sha256": "acdf9c18912a777f596ef411ad059e6b326ddbbe170d1c3269882898cbbd30aa",
-   "title": {
-    "ja": "StellaDesk: PC の Stellarium を NS-5000Z の星図の画面に"
-   },
-   "category": {
-    "ja": "星図"
-   },
-   "license": "Freeware (see the text below)",
-   "changes": {
-    "ja": "テスト配信です。NS-5000Z(v0.20 以降)専用です。Stellarium は、世界中で使われている無料の星図ソフトです(stellarium.org)。望遠鏡の位置を Stellarium に表示し、Stellarium で選んだ天体へ GOTO・同期できます。今夜の予行演習、写野枠、子午線限界の線もあります。Stellarium の準備(リモートコントロールの設定)と使い方は、下の説明にあります。日本語・English"
-   },
-   "readme": "https://raw.githubusercontent.com/OnStepNinja/LUNA-Extras/main/docs/stelladesk/stelladesk_ja.txt"
   },
   {
    "product": "NS-4000 / NS-5000X",
@@ -1063,19 +938,6 @@
   }
  ],
  "news": [
-  {
-   "date": "2026-12-26",
-   "level": "info",
-   "product": "*",
-   "title": {
-    "ja": "NS-5000Z 0.23(ドイツ式)、StellaDesk、Bluetooth アダプタを公開しました(テスト配信)",
-    "en": "NS-5000Z 0.23 (German equatorial), StellaDesk and a Bluetooth adapter are out (test distribution)"
-   },
-   "body": {
-    "ja": "(1) DOG NS-5000Z 0.23: 有線ハンドボックスの SEL と方向ボタン、シリアル 2 に対応しました。NS-4000 から入れ替えるときは設定を引き継がないので、先に設定を控えてください。(2) StellaDesk: パソコンの無料の星図ソフト Stellarium を、NS-5000Z の星図の画面にします。(3) LUNA BT Serial: もう 1 枚の ESP32 を、PC の Bluetooth とシリアル 2 をつなぐアダプタにします。どれも、LUNA Store の項目の下に、配線や使い方の説明があります。ご意見は Q&A へどうぞ。",
-    "en": "(1) DOG NS-5000Z 0.23: SEL and the direction buttons of the wired handbox now work, and Serial 2 was added. Settings of the NS-4000 are not taken over, so write them down before you change. (2) StellaDesk: makes Stellarium, the free planetarium program on your PC, the sky chart of the NS-5000Z. (3) LUNA BT Serial: turns a second ESP32 into an adapter between the Bluetooth of a PC and Serial 2. Wiring and instructions are under each item in LUNA Store. Feedback is welcome on the Q&A board."
-   }
-  },
   {
    "date": "2026-12-14",
    "level": "info",
