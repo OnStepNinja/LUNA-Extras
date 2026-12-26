@@ -181,6 +181,21 @@
     "ja": "LUNA Base",
     "en": "LUNA Base"
    }
+  },
+  "btserial": {
+   "name": {
+    "ja": "Bluetooth アダプタの基板(もう 1 枚の ESP32)",
+    "en": "Bluetooth adapter board (a second ESP32)"
+   },
+   "note": {
+    "ja": "アダプタの基板専用です。赤道儀の基板(NS-4000・NS-5000)には入れないでください",
+    "en": "For the adapter board only. Do not install it on a mount controller (NS-4000 or NS-5000)"
+   },
+   "warn": true,
+   "tab": {
+    "ja": "Bluetooth",
+    "en": "Bluetooth"
+   }
   }
  },
  "apps": [
