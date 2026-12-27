@@ -251,6 +251,49 @@
    }
   },
   {
+   "product": "NS-5000Z-FORK",
+   "mark": "DOG NS-5000Z Fork Ver",
+   "name": "DOG NS-5000Z フォーク式",
+   "version": "0.23",
+   "date": "2026-12-27",
+   "layout": "esp32-4mb-1",
+   "chip": "esp32",
+   "status": "test",
+   "license": "PolyForm Noncommercial",
+   "lang": "ja",
+   "url": "https://raw.githubusercontent.com/OnStepNinja/LUNA-Extras/main/bin/NS5000Z_v0.23_ja_fork.bin",
+   "size": 1392736,
+   "sha256": "9987f89b7ad2fad5d81d9ac18a62b0ef7fdceb49ec5d59ad4f9dc3adf261e308",
+   "title": {
+    "ja": "テスト配信です。フォーク式の赤道儀用のファーム。NS-4000 と同じ基板で動きます",
+    "en": "Test distribution. Firmware for equatorial fork mounts. Runs on the same board as the NS-4000"
+   },
+   "changes": {
+    "ja": "NS-5000Z のフォーク式の最初の公開です。子午線をまたいでも反転せず、まっすぐ GOTO し、追尾も続きます。基板だけの試験は済みましたが、モーターやフォーク式の架台につないだ試験は、まだしていません。NS-4000 から入れ替えるときは、設定を引き継ぎません。先に NS-4000 の設定を控え、入れたあと、モーターを動かす前に 1 回転のパルス数・速さ・向きを設定してください。端子・回路図・設定のしかたは、下の説明にあります",
+    "en": "First release of the NS-5000Z for fork mounts. It goes straight to the target across the meridian without a flip, and keeps tracking. It was tested on the board alone, not yet with motors or on a fork mount. NS-4000 settings are not taken over: write them down first, and set the steps per revolution, speeds and directions before you move the motors. Pins, circuit diagram and settings are in the text below"
+   },
+   "readme": "https://raw.githubusercontent.com/OnStepNinja/LUNA-Extras/main/docs/ns5000z/ns5000z_fork_ja.txt",
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/OnStepNinja/LUNA-Extras/main/images/ja/ns4000_esp32_circuit_v3.png",
+     "caption": {
+      "ja": "ESP32 の基本回路(NS-4000 と共通。シリアル 2 は GPIO16・17)",
+      "en": "Basic ESP32 circuit (shared with the NS-4000; Serial 2 is GPIO16 and 17)"
+     }
+    }
+   ],
+   "hw": "ns4000",
+   "color": "teal",
+   "variant": {
+    "ja": "フォーク式",
+    "en": "Fork"
+   },
+   "category": {
+    "ja": "NS-4000/5000",
+    "en": "NS-4000/5000"
+   }
+  },
+  {
    "product": "NS-4000",
    "mark": "LUNA OnStepNinja NS-4000 v",
    "name": "OnStepNinja NS-4000",
@@ -981,10 +1024,11 @@
    "group": "OnStep",
    "date": "2026-12-27",
    "name": "ns_comparison_ja.txt",
+   "version": "2",
    "lang": "ja",
-   "url": "https://raw.githubusercontent.com/OnStepNinja/LUNA-Extras/main/data/ja/ns_comparison_ja.txt",
-   "size": 3762,
-   "sha256": "4d20dc7a69e9ac8e4467df5c527e12b09aab9c183f630942ce7ba4f4c8fb638e",
+   "url": "https://raw.githubusercontent.com/OnStepNinja/LUNA-Extras/main/data/ja/ns_comparison_ja_v2.txt",
+   "size": 3854,
+   "sha256": "e390408f670565412b34d86d0e7a291f5561ec97124b0f839edfbe63af6ed732",
    "type": "text",
    "title": {
     "ja": "NS-4000 / NS-5000X / NS-5000Z の比較表(どれを選ぶか)"
@@ -995,7 +1039,7 @@
    "license": "Freeware (LICENSE)",
    "images": [
     {
-     "url": "https://raw.githubusercontent.com/OnStepNinja/LUNA-Extras/main/images/ja/ns_comparison_ja.png",
+     "url": "https://raw.githubusercontent.com/OnStepNinja/LUNA-Extras/main/images/ja/ns_comparison_ja_v2.png",
      "caption": {
       "ja": "3 つのファームの比較表(2026-12-27)"
      }
@@ -1088,6 +1132,19 @@
   }
  ],
  "news": [
+  {
+   "date": "2026-12-27",
+   "level": "info",
+   "product": "*",
+   "title": {
+    "ja": "NS-5000Z 0.23(フォーク式)を公開しました(テスト配信)",
+    "en": "NS-5000Z 0.23 for fork mounts is out (test distribution)"
+   },
+   "body": {
+    "ja": "フォーク式の赤道儀用の「DOG NS-5000Z フォーク式 0.23」を公開しました。子午線をまたいでも反転せず、まっすぐ GOTO し、追尾も続きます。基板だけの試験は済みましたが、モーターやフォーク式の架台につないだ試験は、まだしていません。最初は鏡筒を載せずに、低い速さで確かめてください。NS-4000 の設定は引き継がないので、先に控えてください。ドイツ式には「DOG NS-5000Z」を入れてください。NS-4000・NS-5000X・NS-5000Z の比較表は「文書」にあります。ご意見は Q&A へどうぞ。",
+    "en": "\"DOG NS-5000Z Fork 0.23\" for equatorial fork mounts is out. It goes straight to the target across the meridian without a flip, and keeps tracking. It was tested on the board alone, not yet with motors or on a fork mount, so please start without the telescope and at a low speed. Settings of the NS-4000 are not taken over; write them down first. For a German equatorial mount, install \"DOG NS-5000Z\". A comparison of the NS-4000, NS-5000X and NS-5000Z is under \"Documents\". Feedback is welcome on the Q&A board."
+   }
+  },
   {
    "date": "2026-12-26",
    "level": "info",
