@@ -979,6 +979,31 @@
  "data": [
   {
    "group": "OnStep",
+   "date": "2026-12-27",
+   "name": "ns_comparison_ja.txt",
+   "lang": "ja",
+   "url": "https://raw.githubusercontent.com/OnStepNinja/LUNA-Extras/main/data/ja/ns_comparison_ja.txt",
+   "size": 3762,
+   "sha256": "4d20dc7a69e9ac8e4467df5c527e12b09aab9c183f630942ce7ba4f4c8fb638e",
+   "type": "text",
+   "title": {
+    "ja": "NS-4000 / NS-5000X / NS-5000Z の比較表(どれを選ぶか)"
+   },
+   "category": {
+    "ja": "文書"
+   },
+   "license": "Freeware (LICENSE)",
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/OnStepNinja/LUNA-Extras/main/images/ja/ns_comparison_ja.png",
+     "caption": {
+      "ja": "3 つのファームの比較表(2026-12-27)"
+     }
+    }
+   ]
+  },
+  {
+   "group": "OnStep",
    "date": "2026-10-29",
    "name": "onstep_basic_commands.txt",
    "lang": "ja",
