@@ -270,12 +270,12 @@
   {
    "product": "NS-4000 / NS-5000X / NS-5000Z",
    "name": "starchart_ja.html",
-   "version": "0.9.4",
-   "date": "2026-12-15",
+   "version": "0.9.5",
+   "date": "2026-12-31",
    "lang": "ja",
-   "url": "https://raw.githubusercontent.com/OnStepNinja/LUNA-Extras/main/apps/ja/0.9.4/starchart_ja.html",
-   "size": 117243,
-   "sha256": "cfa88e36d9f6394c59032a4cacd0a8c9aa9989247bf206cb06a0d91ea19aa3e8",
+   "url": "https://raw.githubusercontent.com/OnStepNinja/LUNA-Extras/main/apps/ja/0.9.5/starchart_ja.html",
+   "size": 118222,
+   "sha256": "689cc529ac6fe61453d3da63df11e4f9aae1d83849ecd72ddae904acebb849c4",
    "title": {
     "ja": "星図"
    },
@@ -284,7 +284,7 @@
    },
    "license": "Freeware (LICENSE)",
    "changes": {
-    "ja": "テスト配信です。2 つ要ります: この星図と「星図のデータ」。両方を入れてください。0.9.4: NS-5000Z を「DOG NS-5000Z」と表示し、GOTO 速度を軸ごとに pps か恒星時の何倍かで設定できます。追尾タブに恒星時の補正(ppm)を表示、手動移動速度はハンドボックスと同じ 4 段(GOTO・20×・8×・0.5×)です。地平線の下(地面)を塗ります(レイヤー「地面」)"
+    "ja": "テスト配信です。2 つ要ります: この星図と「星図のデータ」。両方を入れてください。0.9.5: 座標の切り替えを直しました。地平座標(上が天頂)では、高度・方位の線(紫)に替わり、左右(東西)が逆になっていたのを直しました。ボタンに今の座標(「赤道」か「地平」)を表示します。GOTO とアライメントの動きは 0.9.4 と同じです。0.9.4 をお使いの方は、この星図だけ入れ替えてください(データはそのまま使えます)。入れ替えても古い画面が出るときは、ブラウザを再読み込みしてください"
    }
   },
   {
@@ -332,6 +332,19 @@
  "data": [],
  "news": [
   {
+   "date": "2026-12-31",
+   "level": "info",
+   "product": "*",
+   "title": {
+    "ja": "星図 0.9.5 を公開しました(地平座標の表示を直しました)",
+    "en": "Star chart 0.9.5 is out (horizontal view fixed)"
+   },
+   "body": {
+    "ja": "星図を地平座標(上が天頂)に切り替えると、左右(東西)が逆に見え、線も赤経・赤緯のままでした。0.9.5 で直し、高度・方位の線(紫)が出ます。ボタンの文字「赤道」「地平」で、今の座標が分かります。GOTO とアライメントの動きは変わりません。0.9.4 をお使いの方は、星図だけ入れ替えてください。データはそのまま使えます。",
+    "en": "In the horizontal view (zenith up) of the star chart, east and west were mirrored and the grid still showed RA / Dec. Version 0.9.5 fixes this and draws altitude / azimuth lines (purple). The button shows the current view, EQ or ALT AZ. GOTO and Align work as before. If you have 0.9.4, download only the star chart; the data file stays the same."
+   }
+  },
+  {
    "date": "2026-12-29",
    "level": "info",
    "product": "*",
@@ -340,8 +353,8 @@
     "en": "A prototype of the NS-5000Z 0.24 for ESP32-S3 (German equatorial and fork) and StellaDesk are out (test distribution)"
    },
    "body": {
-    "ja": "ESP32-S3 で動く NS-5000Z のプロトタイプ(試作)です。Alpaca カメラ「LUNA Camera S3」と同じ、カメラ付きの基板(Freenove ESP32-S3 WROOM CAM、N16R8)で試し、動くことを確かめました。この基板で使うときは、カメラと SD カードを必ず外してください。架台に合わせて、ドイツ式かフォーク式を選んでください。端子は S3 用の NS-4000 と同じです。基板だけの試験で、モーターをつないだ試験は、まだしていません。最初は鏡筒を載せずに、低い速さで確かめてください。NS-4000 の設定は引き継がないので、先に控えてください。星図は 0.9.4 をお使いください。StellaDesk は、パソコンの無料の星図ソフト Stellarium を、NS-5000Z の星図の画面にします。ご意見は Q&A へどうぞ。",
-    "en": "This is a prototype of the NS-5000Z for ESP32-S3. It was tried on the same camera board as the Alpaca camera \"LUNA Camera S3\" (Freenove ESP32-S3 WROOM CAM, N16R8), and it works. When you use this board, always remove the camera and the SD card. Choose German equatorial or fork to match your mount. The pins are the same as the NS-4000 for ESP32-S3. The Japanese version was tested on the board alone, not yet with motors, so please start without the telescope and at a low speed. Settings of the NS-4000 are not taken over; write them down first. Use Star chart 0.9.4. StellaDesk makes Stellarium, the free planetarium program for PCs, the sky chart of the NS-5000Z. Feedback is welcome on the Q&A board."
+    "ja": "ESP32-S3 で動く NS-5000Z のプロトタイプ(試作)です。Alpaca カメラ「LUNA Camera S3」と同じ、カメラ付きの基板(Freenove ESP32-S3 WROOM CAM、N16R8)で試し、動くことを確かめました。この基板で使うときは、カメラと SD カードを必ず外してください。架台に合わせて、ドイツ式かフォーク式を選んでください。端子は S3 用の NS-4000 と同じです。基板だけの試験で、モーターをつないだ試験は、まだしていません。最初は鏡筒を載せずに、低い速さで確かめてください。NS-4000 の設定は引き継がないので、先に控えてください。星図は 0.9.4 以降をお使いください。StellaDesk は、パソコンの無料の星図ソフト Stellarium を、NS-5000Z の星図の画面にします。ご意見は Q&A へどうぞ。",
+    "en": "This is a prototype of the NS-5000Z for ESP32-S3. It was tried on the same camera board as the Alpaca camera \"LUNA Camera S3\" (Freenove ESP32-S3 WROOM CAM, N16R8), and it works. When you use this board, always remove the camera and the SD card. Choose German equatorial or fork to match your mount. The pins are the same as the NS-4000 for ESP32-S3. The Japanese version was tested on the board alone, not yet with motors, so please start without the telescope and at a low speed. Settings of the NS-4000 are not taken over; write them down first. Use Star chart 0.9.4 or later. StellaDesk makes Stellarium, the free planetarium program for PCs, the sky chart of the NS-5000Z. Feedback is welcome on the Q&A board."
    }
   },
   {
