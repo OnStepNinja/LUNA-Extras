@@ -221,6 +221,49 @@
    "product": "NS-5000Z",
    "mark": "DOG NS-5000Z Ver",
    "name": "DOG NS-5000Z",
+   "version": "0.25",
+   "date": "2027-01-01",
+   "layout": "esp32-4mb-1",
+   "chip": "esp32",
+   "status": "test",
+   "license": "PolyForm Noncommercial",
+   "lang": "ja",
+   "url": "https://raw.githubusercontent.com/OnStepNinja/LUNA-Extras/main/bin/NS5000Z_v0.25_ja.bin",
+   "size": 1394240,
+   "sha256": "ff0cf2da5db9948701fb5200cb97bfe6f37ae0cca73a794b2896bce679218926",
+   "title": {
+    "ja": "テスト配信です。ドイツ式の赤道儀用のファーム。NS-4000 と同じ基板で動きます",
+    "en": "Test distribution. Firmware for German equatorial mounts. Runs on the same board as the NS-4000"
+   },
+   "changes": {
+    "ja": "0.25: INDI(KStars / Ekos など)の「LX200 OnStep」からつないだときに、ボタンの反応が遅れたり、気温の警告が出たりしていたのを直しました。ほかの動きは 0.23 と同じで、設定はそのまま使えます。0.23 からは、有線ハンドボックスの方向ボタンと SEL、シリアル 2(GPIO16 = RX、GPIO17 = TX)、Stellarium との連携(StellaDesk)に対応しました。NS-4000 から入れ替えるときは、設定を引き継ぎません。先に NS-4000 の設定を控え、入れたあと、モーターを動かす前に 1 回転のパルス数・速さ・向きを設定してください。端子・回路図・設定のしかたは、下の説明にあります",
+    "en": "New in 0.25: With INDI (KStars / Ekos and others, driver \"LX200 OnStep\"), the buttons no longer react late and the temperature warnings are gone. Everything else works as in 0.23, and your settings are kept. Since 0.23 it supports the direction buttons and SEL of the wired handbox, Serial 2 (GPIO16 = RX, GPIO17 = TX) and Stellarium (with StellaDesk). NS-4000 settings are not taken over: write them down first, and set the steps per revolution, speeds and directions before you move the motors. Pins, circuit diagram and settings are in the text below"
+   },
+   "readme": "https://raw.githubusercontent.com/OnStepNinja/LUNA-Extras/main/docs/ns5000z/ns5000z_ja.txt",
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/OnStepNinja/LUNA-Extras/main/images/ja/ns4000_esp32_circuit_v3.png",
+     "caption": {
+      "ja": "ESP32 の基本回路(NS-4000 と共通。シリアル 2 は GPIO16・17)",
+      "en": "Basic ESP32 circuit (shared with the NS-4000; Serial 2 is GPIO16 and 17)"
+     }
+    }
+   ],
+   "hw": "ns4000",
+   "color": "pink",
+   "variant": {
+    "ja": "ドイツ式(赤道儀)",
+    "en": "German equatorial"
+   },
+   "category": {
+    "ja": "NS-4000/5000",
+    "en": "NS-4000/5000"
+   }
+  },
+  {
+   "product": "NS-5000Z",
+   "mark": "DOG NS-5000Z Ver",
+   "name": "DOG NS-5000Z",
    "version": "0.14",
    "date": "2026-12-15",
    "layout": "esp32-4mb-1",
@@ -271,6 +314,49 @@
    "changes": {
     "ja": "NS-5000Z のフォーク式の最初の公開です。子午線をまたいでも反転せず、まっすぐ GOTO し、追尾も続きます。基板だけの試験は済みましたが、モーターやフォーク式の架台につないだ試験は、まだしていません。NS-4000 から入れ替えるときは、設定を引き継ぎません。先に NS-4000 の設定を控え、入れたあと、モーターを動かす前に 1 回転のパルス数・速さ・向きを設定してください。端子・回路図・設定のしかたは、下の説明にあります",
     "en": "First release of the NS-5000Z for fork mounts. It goes straight to the target across the meridian without a flip, and keeps tracking. It was tested on the board alone, not yet with motors or on a fork mount. NS-4000 settings are not taken over: write them down first, and set the steps per revolution, speeds and directions before you move the motors. Pins, circuit diagram and settings are in the text below"
+   },
+   "readme": "https://raw.githubusercontent.com/OnStepNinja/LUNA-Extras/main/docs/ns5000z/ns5000z_fork_ja.txt",
+   "images": [
+    {
+     "url": "https://raw.githubusercontent.com/OnStepNinja/LUNA-Extras/main/images/ja/ns4000_esp32_circuit_v3.png",
+     "caption": {
+      "ja": "ESP32 の基本回路(NS-4000 と共通。シリアル 2 は GPIO16・17)",
+      "en": "Basic ESP32 circuit (shared with the NS-4000; Serial 2 is GPIO16 and 17)"
+     }
+    }
+   ],
+   "hw": "ns4000",
+   "color": "teal",
+   "variant": {
+    "ja": "フォーク式",
+    "en": "Fork"
+   },
+   "category": {
+    "ja": "NS-4000/5000",
+    "en": "NS-4000/5000"
+   }
+  },
+  {
+   "product": "NS-5000Z-FORK",
+   "mark": "DOG NS-5000Z Fork Ver",
+   "name": "DOG NS-5000Z フォーク式",
+   "version": "0.25",
+   "date": "2027-01-01",
+   "layout": "esp32-4mb-1",
+   "chip": "esp32",
+   "status": "test",
+   "license": "PolyForm Noncommercial",
+   "lang": "ja",
+   "url": "https://raw.githubusercontent.com/OnStepNinja/LUNA-Extras/main/bin/NS5000Z_v0.25_ja_fork.bin",
+   "size": 1392848,
+   "sha256": "254cb576e7aec63854b1e7308e03722521f4b1ab46ab3900f4b71d1c181192a2",
+   "title": {
+    "ja": "テスト配信です。フォーク式の赤道儀用のファーム。NS-4000 と同じ基板で動きます",
+    "en": "Test distribution. Firmware for equatorial fork mounts. Runs on the same board as the NS-4000"
+   },
+   "changes": {
+    "ja": "0.25: INDI(KStars / Ekos など)の「LX200 OnStep」からつないだときに、ボタンの反応が遅れたり、気温の警告が出たりしていたのを直しました。ほかの動きは 0.23 と同じで、設定はそのまま使えます。子午線をまたいでも反転せず、まっすぐ GOTO し、追尾も続きます。基板だけの試験は済みましたが、モーターやフォーク式の架台につないだ試験は、まだしていません。NS-4000 から入れ替えるときは、設定を引き継ぎません。先に NS-4000 の設定を控え、入れたあと、モーターを動かす前に 1 回転のパルス数・速さ・向きを設定してください。端子・回路図・設定のしかたは、下の説明にあります",
+    "en": "New in 0.25: With INDI (KStars / Ekos and others, driver \"LX200 OnStep\"), the buttons no longer react late and the temperature warnings are gone. Everything else works as in 0.23, and your settings are kept. It goes straight to the target across the meridian without a flip, and keeps tracking. It was tested on the board alone, not yet with motors or on a fork mount. NS-4000 settings are not taken over: write them down first, and set the steps per revolution, speeds and directions before you move the motors. Pins, circuit diagram and settings are in the text below"
    },
    "readme": "https://raw.githubusercontent.com/OnStepNinja/LUNA-Extras/main/docs/ns5000z/ns5000z_fork_ja.txt",
    "images": [
@@ -1152,6 +1238,19 @@
   }
  ],
  "news": [
+  {
+   "date": "2027-01-01",
+   "level": "info",
+   "product": "*",
+   "title": {
+    "ja": "NS-5000Z 0.25 を公開しました(INDI での操作が遅れなくなりました)(テスト配信)",
+    "en": "NS-5000Z 0.25 is out (no more delays with INDI) (test distribution)"
+   },
+   "body": {
+    "ja": "ESP32 用と ESP32-S3 用の、ドイツ式とフォーク式です。INDI(KStars / Ekos など)の「LX200 OnStep」からつないだときに、ボタンの反応が遅れたり、気温の警告が出たりしていたのを直しました。ほかの動きは前の版と同じで、設定はそのまま使えます。INDI を使わない方は、急いで入れ替えなくてもかまいません。基板だけの試験で、モーターをつないだ試験は、まだしていません。ESP32-S3 用はプロトタイプです。カメラ付きの基板では、カメラと SD カードを必ず外してください。ご意見は Q&A へどうぞ。",
+    "en": "For ESP32 and ESP32-S3, German equatorial and fork. With INDI (KStars / Ekos and others, driver \"LX200 OnStep\"), the buttons no longer react late and the temperature warnings are gone. Everything else works as before, and your settings are kept. If you do not use INDI, there is no hurry to update. It was tested on the board alone, not yet with motors. The ESP32-S3 version is a prototype: on a camera board, always remove the camera and the SD card. Feedback is welcome on the Q&A board."
+   }
+  },
   {
    "date": "2026-12-31",
    "level": "info",

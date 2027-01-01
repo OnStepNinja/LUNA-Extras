@@ -93,6 +93,40 @@
    }
   },
   {
+   "product": "NS-5000Z",
+   "mark": "DOG NS-5000Z Ver",
+   "name": "DOG NS-5000Z",
+   "version": "0.25",
+   "date": "2027-01-01",
+   "layout": "esp32s3-8mb-1",
+   "chip": "esp32s3",
+   "status": "test",
+   "license": "PolyForm Noncommercial",
+   "lang": "ja",
+   "url": "https://raw.githubusercontent.com/OnStepNinja/LUNA-Extras/main/bin/NS5000Z_s3_v0.25_ja.bin",
+   "size": 1285344,
+   "sha256": "65b6f80a02b29bf9d66c4d6cee6d9e1faa69addf8aae94a5501371e351aab6c9",
+   "title": {
+    "ja": "プロトタイプ(テスト配信)です。ESP32-S3 用のドイツ式の赤道儀のファーム",
+    "en": "Prototype (test distribution). Firmware for German equatorial mounts on ESP32-S3"
+   },
+   "changes": {
+    "ja": "0.25: INDI(KStars / Ekos など)の「LX200 OnStep」からつないだときに、ボタンの反応が遅れたり、気温の警告が出たりしていたのを直しました。ほかの動きは 0.24 と同じで、設定はそのまま使えます。プロトタイプ(試作)です。Alpaca カメラ「LUNA Camera S3」と同じ、カメラ付きの ESP32-S3 の基板(Freenove ESP32-S3 WROOM CAM、N16R8)で試し、動くことを確かめました。カメラと SD カードは、必ず外してください。端子が重なり、勝手に動き出すことがあります。端子は S3 用の NS-4000 と同じで、ESP32 版とは違います。基板だけの試験で、モーターをつないだ試験は、まだしていません。NS-4000 の設定は引き継がないので、先に控えてください。モーターを動かす前に、1 回転のパルス数・速さ・向きを設定してください。端子と設定のしかたは、下の説明にあります",
+    "en": "New in 0.25: With INDI (KStars / Ekos and others, driver \"LX200 OnStep\"), the buttons no longer react late and the temperature warnings are gone. Everything else works as in 0.24, and your settings are kept. This is a prototype. It was tried on the same ESP32-S3 camera board as the Alpaca camera \"LUNA Camera S3\" (Freenove ESP32-S3 WROOM CAM, N16R8), and it works. Always remove the camera and the SD card: they share the pins, and the mount can start to move by itself. The pins are the same as the NS-4000 for ESP32-S3 and differ from the ESP32 version. It was tested on the board alone, not yet with motors. NS-4000 settings are not taken over: write them down first, and set the steps per revolution, speeds and directions before you move the motors. Pins and settings are in the text below"
+   },
+   "readme": "https://raw.githubusercontent.com/OnStepNinja/LUNA-Extras/main/docs/ns5000z/ns5000z_s3_ja.txt",
+   "hw": "ns4000",
+   "color": "pink",
+   "variant": {
+    "ja": "ドイツ式(赤道儀)",
+    "en": "German equatorial"
+   },
+   "category": {
+    "ja": "NS-4000/5000",
+    "en": "NS-4000/5000"
+   }
+  },
+  {
    "product": "NS-5000Z-FORK",
    "mark": "DOG NS-5000Z Fork Ver",
    "name": "DOG NS-5000Z フォーク式",
@@ -113,6 +147,40 @@
    "changes": {
     "ja": "プロトタイプ(試作)です。Alpaca カメラ「LUNA Camera S3」と同じ、カメラ付きの ESP32-S3 の基板(Freenove ESP32-S3 WROOM CAM、N16R8)で試し、動くことを確かめました。カメラと SD カードは、必ず外してください。端子が重なり、勝手に動き出すことがあります。子午線をまたいでも反転せず、まっすぐ GOTO します。端子は S3 用の NS-4000 と同じで、ESP32 版とは違います。基板だけの試験で、モーターをつないだ試験は、まだしていません。NS-4000 の設定は引き継がないので、先に控えてください。モーターを動かす前に、1 回転のパルス数・速さ・向きを設定してください。端子と設定のしかたは、下の説明にあります",
     "en": "This is a prototype. It was tried on the same ESP32-S3 camera board as the Alpaca camera \"LUNA Camera S3\" (Freenove ESP32-S3 WROOM CAM, N16R8), and it works. Always remove the camera and the SD card: they share the pins, and the mount can start to move by itself. It goes straight to the target across the meridian without a flip. The pins are the same as the NS-4000 for ESP32-S3 and differ from the ESP32 version. The Japanese version was tested on the board alone, not yet with motors. NS-4000 settings are not taken over: write them down first, and set the steps per revolution, speeds and directions before you move the motors. Pins and settings are in the text below"
+   },
+   "readme": "https://raw.githubusercontent.com/OnStepNinja/LUNA-Extras/main/docs/ns5000z/ns5000z_s3_fork_ja.txt",
+   "hw": "ns4000",
+   "color": "teal",
+   "variant": {
+    "ja": "フォーク式",
+    "en": "Fork"
+   },
+   "category": {
+    "ja": "NS-4000/5000",
+    "en": "NS-4000/5000"
+   }
+  },
+  {
+   "product": "NS-5000Z-FORK",
+   "mark": "DOG NS-5000Z Fork Ver",
+   "name": "DOG NS-5000Z フォーク式",
+   "version": "0.25",
+   "date": "2027-01-01",
+   "layout": "esp32s3-8mb-1",
+   "chip": "esp32s3",
+   "status": "test",
+   "license": "PolyForm Noncommercial",
+   "lang": "ja",
+   "url": "https://raw.githubusercontent.com/OnStepNinja/LUNA-Extras/main/bin/NS5000Z_s3_v0.25_ja_fork.bin",
+   "size": 1283952,
+   "sha256": "df5d6ebfb05ee22712f34c64b5c4704eb17f9bc5cfc6cfd11c1be0d2edef0728",
+   "title": {
+    "ja": "プロトタイプ(テスト配信)です。ESP32-S3 用のフォーク式の赤道儀のファーム",
+    "en": "Prototype (test distribution). Firmware for equatorial fork mounts on ESP32-S3"
+   },
+   "changes": {
+    "ja": "0.25: INDI(KStars / Ekos など)の「LX200 OnStep」からつないだときに、ボタンの反応が遅れたり、気温の警告が出たりしていたのを直しました。ほかの動きは 0.24 と同じで、設定はそのまま使えます。プロトタイプ(試作)です。Alpaca カメラ「LUNA Camera S3」と同じ、カメラ付きの ESP32-S3 の基板(Freenove ESP32-S3 WROOM CAM、N16R8)で試し、動くことを確かめました。カメラと SD カードは、必ず外してください。端子が重なり、勝手に動き出すことがあります。子午線をまたいでも反転せず、まっすぐ GOTO します。端子は S3 用の NS-4000 と同じで、ESP32 版とは違います。基板だけの試験で、モーターをつないだ試験は、まだしていません。NS-4000 の設定は引き継がないので、先に控えてください。モーターを動かす前に、1 回転のパルス数・速さ・向きを設定してください。端子と設定のしかたは、下の説明にあります",
+    "en": "New in 0.25: With INDI (KStars / Ekos and others, driver \"LX200 OnStep\"), the buttons no longer react late and the temperature warnings are gone. Everything else works as in 0.24, and your settings are kept. This is a prototype. It was tried on the same ESP32-S3 camera board as the Alpaca camera \"LUNA Camera S3\" (Freenove ESP32-S3 WROOM CAM, N16R8), and it works. Always remove the camera and the SD card: they share the pins, and the mount can start to move by itself. It goes straight to the target across the meridian without a flip. The pins are the same as the NS-4000 for ESP32-S3 and differ from the ESP32 version. It was tested on the board alone, not yet with motors. NS-4000 settings are not taken over: write them down first, and set the steps per revolution, speeds and directions before you move the motors. Pins and settings are in the text below"
    },
    "readme": "https://raw.githubusercontent.com/OnStepNinja/LUNA-Extras/main/docs/ns5000z/ns5000z_s3_fork_ja.txt",
    "hw": "ns4000",
@@ -331,6 +399,19 @@
  ],
  "data": [],
  "news": [
+  {
+   "date": "2027-01-01",
+   "level": "info",
+   "product": "*",
+   "title": {
+    "ja": "NS-5000Z 0.25 を公開しました(INDI での操作が遅れなくなりました)(テスト配信)",
+    "en": "NS-5000Z 0.25 is out (no more delays with INDI) (test distribution)"
+   },
+   "body": {
+    "ja": "ESP32 用と ESP32-S3 用の、ドイツ式とフォーク式です。INDI(KStars / Ekos など)の「LX200 OnStep」からつないだときに、ボタンの反応が遅れたり、気温の警告が出たりしていたのを直しました。ほかの動きは前の版と同じで、設定はそのまま使えます。INDI を使わない方は、急いで入れ替えなくてもかまいません。基板だけの試験で、モーターをつないだ試験は、まだしていません。ESP32-S3 用はプロトタイプです。カメラ付きの基板では、カメラと SD カードを必ず外してください。ご意見は Q&A へどうぞ。",
+    "en": "For ESP32 and ESP32-S3, German equatorial and fork. With INDI (KStars / Ekos and others, driver \"LX200 OnStep\"), the buttons no longer react late and the temperature warnings are gone. Everything else works as before, and your settings are kept. If you do not use INDI, there is no hurry to update. It was tested on the board alone, not yet with motors. The ESP32-S3 version is a prototype: on a camera board, always remove the camera and the SD card. Feedback is welcome on the Q&A board."
+   }
+  },
   {
    "date": "2026-12-31",
    "level": "info",
